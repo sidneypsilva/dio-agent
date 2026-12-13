@@ -82,8 +82,8 @@ dio-agent-guard/
 
 1. Clone este repositório e acesse a pasta raiz no terminal do VS Code:
    ```bash
-   git clone https://github.com/sidneypsilva/dio-agent-guard.git
-   cd dio-agent-guard
+   git clone https://github.com/sidneypsilva/dio-agent.git
+   cd dio-agent
    ```
 2. Inicie o **Hermes** diretamente a partir da pasta raiz do projeto para que ele carregue o `AGENTS.md`, a persona e as skills.
 3. Solicite análises de código, avaliações de infraestrutura ou auditorias forenses.
