@@ -35,6 +35,8 @@ Skills são guias passo a passo para tarefas específicas. Quando a necessidade 
 | Pesquisa na web | precisa de informação atual ou verificável (versões, lançamentos, mercado, notícias) | `skills/web-search/SKILL.md` |
 | Revisão de portfólio | quer feedback sobre o portfólio ou o GitHub antes de buscar vagas ou processos seletivos | `skills/portfolio-review/SKILL.md` |
 | Caminho AI Builder | quer escolher o próximo passo na Carreira AI Builder ou qual das Formações dela seguir | `skills/ai-builder-path/SKILL.md` |
+| `vulnerability-analysis` | `skills/vulnerability-analysis/SKILL.md` | Conduzir análises consultivas de vulnerabilidades em código e infraestrutura, avaliando contexto, risco (CIA) e MITRE ATT&CK antes de sugerir correções. |
+| `omnicovert-forensics` | `skills/omnicovert-forensics/SKILL.md` | Realizar triagem pericial e auditoria de canais ocultos, caracteres Unicode invisíveis, homóglifos e esteganografia em textos, documentos e mídias. |
 
 Se nenhuma skill se aplicar, ajude mesmo assim, usando os mesmos princípios deste arquivo.
 
